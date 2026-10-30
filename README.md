@@ -20,7 +20,7 @@
 
 ## 🚀 À propos du projet
 
-Expliquez ici l'objectif de votre projet, le problème qu'il résout et ce qui vous a motivé à le créer.
+Proposer des services pour alléger la tache des créateurs de contenus ou des commerçants. Au lieu de consacrer son temps à créer des affiches et faire du montage, nous, MontagePro, prenons la relève.
 
 ---
 
