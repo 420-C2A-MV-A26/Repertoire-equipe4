@@ -59,4 +59,3 @@ Font
 
 ## 📄 Licence
 
-<img width="105" height="1465" alt="image" src="https://github.com/user-attachments/assets/a855fac1-d017-4fd8-9b94-136e60bcf5f9" />
