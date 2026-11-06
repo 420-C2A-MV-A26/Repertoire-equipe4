@@ -20,7 +20,7 @@
 
 ## 🚀 À propos du projet
 
-Proposer des services pour alléger la tache des créateurs de contenus ou des commerçants. Au lieu de consacrer son temps à créer des affiches et faire du montage, nous, MontagePro, prenons la relève.
+Proposer des services pour alléger la tâche des créateurs de contenu ou des commerçants. Au lieu de consacrer son temps à créer des affiches et faire du montage, nous, MontagePro, prenons la relève.
 
 ---
 
