@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Parlez-nous de votre prochain projet créatif.">
+    <title>Booker un service — MontagePro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#contenu">Passer au contenu</a>
+    <header class="site-header"><div class="container header-inner"><a class="brand" href="index.html">Montage<span>Pro</span></a><details class="mobile-menu"><summary aria-label="Ouvrir le menu">Menu</summary><nav class="main-nav" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="services.html">Nos services</a><a href="a-propos.html">À propos</a><a href="contact.html">Nous contacter</a><a class="button button-primary nav-cta" href="reservation.html" aria-current="page">Booker un service</a></nav></details><nav class="main-nav desktop-nav" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="services.html">Nos services</a><a href="a-propos.html">À propos</a><a href="contact.html">Nous contacter</a><a class="button button-primary nav-cta" href="reservation.html" aria-current="page">Booker un service</a></nav></div></header>
+    <main id="contenu" class="container booking-page">
+        <p class="eyebrow">Booker un service</p><h1>Votre projet commence ici.</h1><p class="lead">Quelques détails pour imaginer ensemble le contenu qu'il vous faut.</p>
+        <div class="booking-layout">
+            <aside class="booking-aside">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Un espace de travail dédié à la création" loading="lazy">
+                <h2>Une idée.<br>Une équipe à vos côtés.</h2>
+                <ol class="booking-steps"><li><strong>01 — Votre demande</strong><span>Vous nous partagez vos envies et vos besoins.</span></li><li><strong>02 — Notre échange</strong><span>Nous précisons ensemble le projet et les modalités.</span></li><li><strong>03 — La création</strong><span>Le projet démarre après votre validation.</span></li></ol>
+                <div class="note-box"><strong>Une demande, pas un engagement.</strong><p>Les détails et le tarif sont confirmés ensemble avant de commencer.</p></div>
+            </aside>
+            <form class="booking-form needs-validation" action="confirmation.html" method="post" novalidate>
+                <h2>Parlez-nous de vous et de votre projet</h2><p class="form-intro">Tous les champs marqués d'un * sont obligatoires.</p>
+                <div class="form-alert" role="alert" aria-live="polite" hidden><strong>Votre demande n'a pas pu être envoyée.</strong><span>Complétez les champs obligatoires indiqués ci-dessous.</span></div>
+                <div class="form-grid">
+                    <div class="form-field"><label for="first-name">Prénom <span aria-hidden="true">*</span></label><input id="first-name" name="prenom" autocomplete="given-name" placeholder="Votre prénom" required aria-describedby="first-name-error"><span class="field-error" id="first-name-error">Indiquez votre prénom.</span></div>
+                    <div class="form-field"><label for="last-name">Nom <span aria-hidden="true">*</span></label><input id="last-name" name="nom" autocomplete="family-name" placeholder="Votre nom" required aria-describedby="last-name-error"><span class="field-error" id="last-name-error">Indiquez votre nom.</span></div>
+                    <div class="form-field"><label for="booking-email">Courriel <span aria-hidden="true">*</span></label><input id="booking-email" name="courriel" type="email" autocomplete="email" placeholder="vous@exemple.com" required aria-describedby="booking-email-error"><span class="field-error" id="booking-email-error">Indiquez une adresse courriel valide.</span></div>
+                    <div class="form-field"><label for="phone">Téléphone (facultatif)</label><input id="phone" name="telephone" type="tel" autocomplete="tel" placeholder="Votre numéro de téléphone"></div>
+                    <fieldset class="form-field form-full"><legend>Service souhaité <span aria-hidden="true">*</span></legend><div class="choice-row"><label class="choice-card"><input type="radio" name="service" value="Montage vidéo" required><span>Montage vidéo</span></label><label class="choice-card"><input type="radio" name="service" value="Création d'affiches"><span>Création d'affiches</span></label><label class="choice-card"><input type="radio" name="service" value="Les deux"><span>Les deux</span></label></div><span class="field-error" id="service-error">Choisissez un service.</span></fieldset>
+                    <div class="form-field form-full"><label for="date">Date souhaitée <span aria-hidden="true">*</span></label><input id="date" name="date" type="date" required aria-describedby="date-error"><span class="field-error" id="date-error">Précisez la date souhaitée.</span></div>
+                    <div class="form-field form-full"><label for="project-description">Description du projet <span aria-hidden="true">*</span></label><textarea id="project-description" name="description" placeholder="Décrivez votre idée, vos objectifs, le format et les éléments dont vous disposez..." required minlength="10" aria-describedby="description-error"></textarea><span class="field-error" id="description-error">Décrivez votre projet en quelques mots.</span></div>
+                </div>
+                <p class="form-note">Vos informations restent confidentielles et servent uniquement au suivi de votre demande.</p>
+                <div class="button-row form-actions"><button class="button button-primary" type="submit">Envoyer ma demande</button><span>Nous avons hâte de découvrir votre idée.</span></div>
+            </form>
+        </div>
+    </main>
+    <footer class="site-footer"><div class="container footer-grid"><div class="footer-about"><a class="brand brand-light" href="index.html">Montage<span>Pro</span></a><p class="footer-tagline">Votre vision. Notre savoir-faire.</p><p>Montage vidéo et création d'affiches pour<br class="desktop-break"> les créateurs de contenu et les entrepreneurs.</p></div><div><h2>Explorer</h2><a href="index.html">Accueil</a><a href="services.html">Nos services</a><a href="a-propos.html">À propos</a><a href="contact.html">Nous contacter</a><a href="reservation.html">Booker un service</a></div><div><h2>Suivre le studio</h2><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram →</a><a href="https://www.tiktok.com/" target="_blank" rel="noreferrer">TikTok →</a></div><div class="footer-bottom"><span>© MontagePro. Tous droits réservés.</span><span>Créé avec passion, pensé pour vous.</span></div></div></footer>
+</body>
+</html>

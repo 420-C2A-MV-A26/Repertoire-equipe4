@@ -1,11 +1,125 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr-CA">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="MontagePro crée des vidéos et des affiches qui donnent de l'ampleur à vos idées.">
+    <title>MontagePro — Votre vision. Notre savoir-faire.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    Bonjour
+    <a class="skip-link" href="#contenu">Passer au contenu</a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html" aria-label="MontagePro, accueil">Montage<span>Pro</span></a>
+            <details class="mobile-menu">
+                <summary aria-label="Ouvrir le menu">Menu</summary>
+                <nav class="main-nav" aria-label="Navigation principale">
+                    <a href="index.html" aria-current="page">Accueil</a>
+                    <a href="services.html">Nos services</a>
+                    <a href="a-propos.html">À propos</a>
+                    <a href="contact.html">Nous contacter</a>
+                    <a class="button button-primary nav-cta" href="reservation.html">Booker un service</a>
+                </nav>
+            </details>
+            <nav class="main-nav desktop-nav" aria-label="Navigation principale">
+                <a href="index.html" aria-current="page">Accueil</a>
+                <a href="services.html">Nos services</a>
+                <a href="a-propos.html">À propos</a>
+                <a href="contact.html">Nous contacter</a>
+                <a class="button button-primary nav-cta" href="reservation.html">Booker un service</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenu">
+        <section class="container hero section-space">
+            <div class="hero-copy">
+                <p class="eyebrow">Le studio des créateurs ambitieux</p>
+                <h1>Votre contenu mérite un montage professionnel.</h1>
+                <p class="lead">Des vidéos qui captivent. Des affiches qui se remarquent. Nous donnons vie à vos idées, pendant que vous faites grandir votre activité.</p>
+                <div class="button-row">
+                    <a class="button button-primary" href="reservation.html">Booker un service</a>
+                    <a class="button button-outline" href="services.html">Découvrir nos services</a>
+                </div>
+                <p class="microcopy">Pour les créateurs de contenu et les entrepreneurs.</p>
+            </div>
+            <figure class="hero-visual">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="Espace de travail créatif avec ordinateur et matériel de production" fetchpriority="high">
+                <figcaption><span>Votre vision. Notre savoir-faire.</span><span>01 / Studio</span></figcaption>
+            </figure>
+        </section>
+
+        <section class="band section-space">
+            <div class="container">
+                <div class="section-heading heading-with-action">
+                    <div>
+                        <p class="eyebrow">Ce que nous faisons</p>
+                        <h2>Deux expertises. Un même impact.</h2>
+                    </div>
+                    <a class="button button-outline" href="services.html">Tous nos services</a>
+                </div>
+                <div class="service-cards">
+                    <article class="service-card">
+                        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Caméra utilisée pour une production vidéo" loading="lazy">
+                        <div class="service-card-copy">
+                            <span class="card-index">01</span>
+                            <h3>Montage vidéo</h3>
+                            <p>De vos séquences brutes à une vidéo fluide et percutante, pensée pour votre audience.</p>
+                            <a class="button button-outline" href="services.html#montage-video">Découvrir le service</a>
+                        </div>
+                    </article>
+                    <article class="service-card">
+                        <img src="https://images.unsplash.com/photo-1507643179773-3e975d7ac515?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Affiches imprimées exposées dans un espace créatif" loading="lazy">
+                        <div class="service-card-copy">
+                            <span class="card-index">02</span>
+                            <h3>Création d'affiches</h3>
+                            <p>Des visuels soignés pour vos événements, votre commerce et toutes vos grandes idées.</p>
+                            <a class="button button-outline" href="services.html#creation-affiches">Découvrir le service</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="container section-space">
+            <div class="section-heading">
+                <p class="eyebrow">L'esprit MontagePro</p>
+                <h2>Vous créez. Nous peaufinons.</h2>
+            </div>
+            <div class="value-grid">
+                <article><span class="card-index">01</span><h3>Gain de temps</h3><p>Concentrez-vous sur vos idées et votre activité. Nous nous occupons du reste.</p></article>
+                <article><span class="card-index">02</span><h3>Résultat professionnel</h3><p>Un montage précis et des visuels cohérents pour valoriser votre image.</p></article>
+                <article><span class="card-index">03</span><h3>Service personnalisé</h3><p>Une équipe à votre écoute, du premier échange aux dernières retouches.</p></article>
+            </div>
+        </section>
+
+        <section class="band section-space">
+            <div class="container">
+                <div class="section-heading"><p class="eyebrow">Simple, du début à la fin</p><h2>Votre prochain projet, en 3 étapes.</h2></div>
+                <div class="steps-grid">
+                    <article><span class="step-number">1</span><h3>Parlez-nous de votre idée</h3><p>Choisissez votre service et racontez-nous votre projet.</p></article>
+                    <article><span class="step-number">2</span><h3>Nous créons pour vous</h3><p>Nous échangeons avec vous, puis nous passons à la création.</p></article>
+                    <article><span class="step-number">3</span><h3>Partagez votre contenu</h3><p>Validez le résultat et donnez à votre projet la visibilité qu'il mérite.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-band">
+            <div class="container cta-inner"><div><h2>Et si on donnait vie à votre projet&nbsp;?</h2><p>Une idée en tête&nbsp;? Parlons-en et créons quelque chose qui vous ressemble.</p></div><a class="button button-primary" href="reservation.html">Booker un service</a></div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-about"><a class="brand brand-light" href="index.html">Montage<span>Pro</span></a><p class="footer-tagline">Votre vision. Notre savoir-faire.</p><p>Montage vidéo et création d'affiches pour<br class="desktop-break"> les créateurs de contenu et les entrepreneurs.</p></div>
+            <div><h2>Explorer</h2><a href="index.html">Accueil</a><a href="services.html">Nos services</a><a href="a-propos.html">À propos</a><a href="contact.html">Nous contacter</a><a href="reservation.html">Booker un service</a></div>
+            <div><h2>Suivre le studio</h2><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram →</a><a href="https://www.tiktok.com/" target="_blank" rel="noreferrer">TikTok →</a></div>
+            <div class="footer-bottom"><span>© MontagePro. Tous droits réservés.</span><span>Créé avec passion, pensé pour vous.</span></div>
+        </div>
+    </footer>
 </body>
 </html>

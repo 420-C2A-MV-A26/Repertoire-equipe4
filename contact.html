@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Une question, une envie, un projet? Écrivez à l'équipe MontagePro.">
+    <title>Nous contacter — MontagePro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#contenu">Passer au contenu</a>
+    <header class="site-header"><div class="container header-inner"><a class="brand" href="index.html">Montage<span>Pro</span></a><details class="mobile-menu"><summary aria-label="Ouvrir le menu">Menu</summary><nav class="main-nav" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="services.html">Nos services</a><a href="a-propos.html">À propos</a><a href="contact.html" aria-current="page">Nous contacter</a><a class="button button-primary nav-cta" href="reservation.html">Booker un service</a></nav></details><nav class="main-nav desktop-nav" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="services.html">Nos services</a><a href="a-propos.html">À propos</a><a href="contact.html" aria-current="page">Nous contacter</a><a class="button button-primary nav-cta" href="reservation.html">Booker un service</a></nav></div></header>
+    <main id="contenu" class="container page-intro contact-page">
+        <p class="eyebrow">Nous contacter</p><h1>Parlons de votre prochaine idée.</h1><p class="lead">Une question, une envie, un projet&nbsp;? Nous sommes à votre écoute.</p>
+        <div class="contact-layout">
+            <form class="form-stack needs-validation" action="confirmation.html" method="post" novalidate>
+                <div class="form-field"><label for="contact-name">Nom <span aria-hidden="true">*</span></label><input id="contact-name" name="nom" autocomplete="name" placeholder="Votre nom" required aria-describedby="contact-name-error"><span class="field-error" id="contact-name-error">Indiquez votre nom.</span></div>
+                <div class="form-field"><label for="contact-email">Courriel <span aria-hidden="true">*</span></label><input id="contact-email" name="courriel" type="email" autocomplete="email" placeholder="vous@exemple.com" required aria-describedby="contact-email-error"><span class="field-error" id="contact-email-error">Indiquez une adresse courriel valide.</span></div>
+                <div class="form-field"><label for="contact-message">Message <span aria-hidden="true">*</span></label><textarea id="contact-message" name="message" placeholder="Décrivez votre projet ou posez-nous votre question..." required aria-describedby="contact-message-error"></textarea><span class="field-error" id="contact-message-error">Écrivez quelques mots sur votre demande.</span></div>
+                <p class="form-note">Vos informations sont utilisées uniquement pour répondre à votre message.</p>
+                <button class="button button-primary" type="submit">Envoyer mon message</button>
+            </form>
+            <aside class="contact-aside"><h2>La conversation commence ici.</h2><p>Découvrez notre univers et suivez nos prochaines créations sur les réseaux sociaux.</p><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram →</a><a href="https://www.tiktok.com/" target="_blank" rel="noreferrer">TikTok →</a><p class="aside-question">Vous savez déjà ce qu'il vous faut&nbsp;?</p><a class="button button-outline" href="reservation.html">Booker un service</a></aside>
+        </div>
+    </main>
+    <footer class="site-footer"><div class="container footer-grid"><div class="footer-about"><a class="brand brand-light" href="index.html">Montage<span>Pro</span></a><p class="footer-tagline">Votre vision. Notre savoir-faire.</p><p>Montage vidéo et création d'affiches pour<br class="desktop-break"> les créateurs de contenu et les entrepreneurs.</p></div><div><h2>Explorer</h2><a href="index.html">Accueil</a><a href="services.html">Nos services</a><a href="a-propos.html">À propos</a><a href="contact.html">Nous contacter</a><a href="reservation.html">Booker un service</a></div><div><h2>Suivre le studio</h2><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram →</a><a href="https://www.tiktok.com/" target="_blank" rel="noreferrer">TikTok →</a></div><div class="footer-bottom"><span>© MontagePro. Tous droits réservés.</span><span>Créé avec passion, pensé pour vous.</span></div></div></footer>
+</body>
+</html>
