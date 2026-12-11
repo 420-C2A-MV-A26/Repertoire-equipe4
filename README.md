@@ -26,22 +26,27 @@ Proposer des services pour alléger la tâche des créateurs de contenu ou des c
 
 ## ✨ Fonctionnalités
 
+booker UN SERVICE, NOUS CONTACTER, s'informer sur les fondatrices, m'informer sur les services proposés
 
 ---
 
 ## 🛠️ Technologies utilisées
 
+HTML
+CSS
+VS CODE
+GITHUB
+README
+FIGMA
 
 ---
 
 ## ⚙️ Figma
-Design
-Couleurs
-Font
+Images générées avec IA, création de la maquette, des pages  
 
 
 ## 📦 IA
-
+générer les images, générer les pages HTML et  CSS, générer le site web
 
 
 ## 💡 Utilisation
